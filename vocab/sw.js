@@ -1,6 +1,6 @@
 // The production build fills these with a content hash and all local app files.
-const VERSION = '5a6c15c29dbe1a7d';
-const PRECACHE = ["./","./assets/claude-VjneM63s.js","./assets/index-DUluFziw.css","./assets/index-Di-Ynukp.js","./assets/node.browser-CzEwus7-.js","./assets/node.browser-OG3gKQhj.js","./icon-180.png","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
+const VERSION = 'd7aef8338e3c47b9';
+const PRECACHE = ["./","./assets/claude-D2nCNoUE.js","./assets/index-BDsVqX76.css","./assets/index-CvjAnzZL.js","./assets/node.browser-DB6_Knln.js","./assets/node.browser-WxWVWCVB.js","./icon-180.png","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
 const ROOT = new URL(self.registration.scope);
 const PREFIX = `vocab:${ROOT.pathname}:`;
 const CACHE = PREFIX + VERSION;
