@@ -1,6 +1,6 @@
-// The production build fills these with a content hash and all local app files.
-const VERSION = '9127e6fbb780fc59';
-const PRECACHE = ["./","./assets/claude-gYUHrCZt.js","./assets/index-BIMjZLWJ.js","./assets/index-C293dY4I.css","./assets/node.browser-C1EvlxEw.js","./assets/node.browser-DJtGWXaR.js","./icon-180.png","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./licences/LICENSE.md","./licences/WNDB_License.txt","./manifest.webmanifest"];
+// The production build excludes the optional dictionary from the offline shell.
+const VERSION = '209cfd473bcee630';
+const PRECACHE = ["./","./assets/claude-CARYN8U3.js","./assets/index-B-vaaK9Z.js","./assets/index-C293dY4I.css","./assets/node.browser-DMoQnbXM.js","./assets/node.browser-DcAHS2ta.js","./icon-180.png","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./licences/LICENSE.md","./licences/WNDB_License.txt","./manifest.webmanifest"];
 const ROOT = new URL(self.registration.scope);
 const PREFIX = `vocab:${ROOT.pathname}:`;
 const CACHE = PREFIX + VERSION;
@@ -18,6 +18,8 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
+  // Chosen senses live in the word bank. Don't retain entire lookup files here.
+  if (url.pathname.startsWith(ROOT.pathname + 'lookup/')) return;
   if (request.method !== 'GET' || url.origin !== ROOT.origin || !url.pathname.startsWith(ROOT.pathname)) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
