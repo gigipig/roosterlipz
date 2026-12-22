@@ -1,6 +1,6 @@
 // The production build excludes the optional dictionary from the offline shell.
-const VERSION = '209cfd473bcee630';
-const PRECACHE = ["./","./assets/claude-CARYN8U3.js","./assets/index-B-vaaK9Z.js","./assets/index-C293dY4I.css","./assets/node.browser-DMoQnbXM.js","./assets/node.browser-DcAHS2ta.js","./icon-180.png","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./licences/LICENSE.md","./licences/WNDB_License.txt","./manifest.webmanifest"];
+const VERSION = '4d7337c6d73f7ff3';
+const PRECACHE = ["./","./assets/claude-DMCTPT_q.js","./assets/index-C293dY4I.css","./assets/index-COsnVQt5.js","./assets/node.browser-D8-Xu715.js","./assets/node.browser-DATBOjHv.js","./icon-180.png","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./licences/LICENSE.md","./licences/WNDB_License.txt","./manifest.webmanifest"];
 const ROOT = new URL(self.registration.scope);
 const PREFIX = `vocab:${ROOT.pathname}:`;
 const CACHE = PREFIX + VERSION;
